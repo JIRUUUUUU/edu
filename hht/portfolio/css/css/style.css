@@ -9,7 +9,7 @@ body {
 header{
     background-image:
       linear-gradient(rgba(74, 53, 38, 0.42), rgba(74, 53, 38, 0.42)),
-      url("HOT_COFFEE.jpg");
+      url("coffee.png.png");
     background-size: cover;
     background-position: center;
     box-sizing: border-box;
@@ -17,6 +17,13 @@ header{
     padding: 40px;
 }
 
+main{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: #fff8ec;
+  box-shadow: 0 2px 5px rgba(60, 38, 23, 0.85);
+}
 nav a,
 footer a {
   color: #fff8ec;
